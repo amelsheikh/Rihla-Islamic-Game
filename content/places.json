@@ -1,0 +1,26 @@
+{
+  "note": "Home cities offered on the globe (R0_Globe) and the places of the journey. Coordinates are approximate city centres entered by the developer (NEEDS_REVIEW.md H6). 'region' groups the home dressing (house, school, market) in R1_Home.",
+  "homeCities": [
+    { "id": "toronto",      "lat": 43.653,  "lon": -79.383, "region": "north-america", "name": { "en": "Toronto",      "ar": "تورنتو" } },
+    { "id": "chicago",      "lat": 41.878,  "lon": -87.630, "region": "north-america", "name": { "en": "Chicago",      "ar": "شيكاغو" } },
+    { "id": "london",       "lat": 51.507,  "lon": -0.128,  "region": "europe",        "name": { "en": "London",       "ar": "لندن" } },
+    { "id": "paris",        "lat": 48.857,  "lon": 2.352,   "region": "europe",        "name": { "en": "Paris",        "ar": "باريس" } },
+    { "id": "istanbul",     "lat": 41.008,  "lon": 28.978,  "region": "middle-east",   "name": { "en": "Istanbul",     "ar": "إسطنبول" } },
+    { "id": "cairo",        "lat": 30.044,  "lon": 31.236,  "region": "middle-east",   "name": { "en": "Cairo",        "ar": "القاهرة" } },
+    { "id": "dubai",        "lat": 25.205,  "lon": 55.271,  "region": "middle-east",   "name": { "en": "Dubai",        "ar": "دبي" } },
+    { "id": "lagos",        "lat": 6.524,   "lon": 3.379,   "region": "africa",        "name": { "en": "Lagos",        "ar": "لاغوس" } },
+    { "id": "johannesburg", "lat": -26.204, "lon": 28.047,  "region": "africa",        "name": { "en": "Johannesburg", "ar": "جوهانسبرغ" } },
+    { "id": "karachi",      "lat": 24.861,  "lon": 67.010,  "region": "asia",          "name": { "en": "Karachi",      "ar": "كراتشي" } },
+    { "id": "kuala-lumpur", "lat": 3.139,   "lon": 101.687, "region": "asia",          "name": { "en": "Kuala Lumpur", "ar": "كوالالمبور" } },
+    { "id": "jakarta",      "lat": -6.208,  "lon": 106.846, "region": "asia",          "name": { "en": "Jakarta",      "ar": "جاكرتا" } },
+    { "id": "sydney",       "lat": -33.869, "lon": 151.209, "region": "oceania",       "name": { "en": "Sydney",       "ar": "سيدني" } }
+  ],
+  "journey": [
+    { "id": "amman",    "lat": 31.951, "lon": 35.934, "name": { "en": "Amman",            "ar": "عمّان" } },
+    { "id": "aqaba",    "lat": 29.532, "lon": 35.006, "name": { "en": "Aqaba",            "ar": "العقبة" } },
+    { "id": "umm-qais", "lat": 32.655, "lon": 35.680, "name": { "en": "Umm Qais",         "ar": "أمّ قيس" } },
+    { "id": "bridge",   "lat": 31.873, "lon": 35.540, "name": { "en": "King Hussein / Allenby Bridge", "ar": "جسر الملك حسين (اللنبي)" } },
+    { "id": "ariha",    "lat": 31.857, "lon": 35.444, "name": { "en": "Ariha (Jericho)",  "ar": "أريحا" } },
+    { "id": "alquds",   "lat": 31.777, "lon": 35.234, "name": { "en": "AlQuds",           "ar": "القدس" } }
+  ]
+}
