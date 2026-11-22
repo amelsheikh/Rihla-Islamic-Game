@@ -7,7 +7,7 @@ lands around Palestine, finds a lawful way in, and ends with Fajr in al-Aqsa.
 It is built in Unity 6 and shares its engine with
 [Rihla: Roads Without Borders](https://github.com/amelsheikh/Rihla-Islamic-Game) through the `com.rihla.core` package.
 
-**State:** M0 (setup): the Unity project opens to the globe (M0c done). See [docs/ROADMAP.md](docs/ROADMAP.md).
+**State:** M1, the prologue (The Letter), done: the globe, choosing, the home, Layla's letter, Nana's book, the satchel. See [docs/ROADMAP.md](docs/ROADMAP.md).
 
 - The plan: [docs/PLAN.md](docs/PLAN.md)
 - Tone and cause rules: [docs/TONE.md](docs/TONE.md)
@@ -34,8 +34,8 @@ interface files have the same keys.
 `-force-d3d11` to the project's command line arguments in the Hub.
 
 - The shared engine comes from the Rihla repository at a tag, set in `unity/Packages/manifest.json`
-  (`com.rihla.core`, `...#core-v0.1.0`). Git on this PC must be able to read that private repository.
+  (`com.rihla.core`, `...#core-v0.2.0`). Git on this PC must be able to read that private repository.
 - Content: edit `content/`, then `npm run unity:export` copies it to `unity/Assets/AlQuds/Content` (never edit the copy).
 - The map: put a Cesium ion token in `unity/Assets/StreamingAssets/cesium_ion_token.txt` (git-ignored, never commit it).
-- Menus: *Road to AlQuds > Build R0 Globe* builds the opening scene; *Road to AlQuds > Build for Windows* writes
+- Menus: *Road to AlQuds > Build R0 Globe* and *Build R1 Home* build the scenes; *Road to AlQuds > Build for Windows* writes
   `Builds/Windows/RoadToAlQuds.exe`. `RoadToAlQuds.exe -quitafter 60` logs the frame rate and quits.
