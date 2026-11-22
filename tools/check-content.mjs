@@ -8,8 +8,9 @@
 // 7. Every "layer" value is "child" or "adult".
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = new URL('../content/', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../content/', import.meta.url)); // a plain path on Windows too
 const problems = [];
 const files = [];
 
