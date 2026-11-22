@@ -1,0 +1,100 @@
+{
+  "note": "The market challenge (M2b). Every product and brand here is FICTIONAL (docs/TONE.md). 'label' is what is printed on the pack; 'lesson' names the skill it teaches. The label facts behind the lessons are NEEDS_REVIEW.md T1 to T3 and must be checked before M2b is built.",
+  "budget": 20,
+  "products": [
+    {
+      "id": "olive-oil-palestine",
+      "price": 9,
+      "brand": "Zaytouna Hills",
+      "name": {
+        "en": "Extra virgin olive oil",
+        "ar": "زيت زيتون بكر ممتاز"
+      },
+      "label": {
+        "en": "Product of Palestine. Pressed near Jenin.",
+        "ar": "منتج فلسطيني. عُصر قرب جنين."
+      },
+      "lesson": "find-palestinian"
+    },
+    {
+      "id": "dates-settlement",
+      "price": 5,
+      "brand": "Golden Oasis",
+      "name": {
+        "en": "Medjool dates",
+        "ar": "تمر مجهول"
+      },
+      "label": {
+        "en": "Origin: West Bank (Israeli settlement).",
+        "ar": "المنشأ: الضفّة الغربيّة (مستوطنة إسرائيليّة)."
+      },
+      "lesson": "read-origin"
+    },
+    {
+      "id": "dates-ariha",
+      "price": 6,
+      "brand": "Ariha Palms",
+      "name": {
+        "en": "Medjool dates",
+        "ar": "تمر مجهول"
+      },
+      "label": {
+        "en": "Product of Palestine. Grown in Ariha.",
+        "ar": "منتج فلسطيني. زُرع في أريحا."
+      },
+      "lesson": "find-palestinian"
+    },
+    {
+      "id": "zaatar",
+      "price": 3,
+      "brand": "Sitti's Kitchen",
+      "name": {
+        "en": "Za'atar",
+        "ar": "زعتر"
+      },
+      "label": {
+        "en": "Product of Palestine. Fair trade.",
+        "ar": "منتج فلسطيني. تجارة عادلة."
+      },
+      "lesson": "fair-trade"
+    },
+    {
+      "id": "biscuits-barcode",
+      "price": 2,
+      "brand": "Crunchy Moon",
+      "name": {
+        "en": "Biscuits",
+        "ar": "بسكويت"
+      },
+      "label": {
+        "en": "Made in the country printed on the pack; the barcode alone does not tell you.",
+        "ar": "صُنع في البلد المكتوب على العلبة؛ الباركود وحده لا يخبرك بذلك."
+      },
+      "lesson": "barcode-myth"
+    }
+  ],
+  "lessons": {
+    "read-origin": {
+      "layer": "child",
+      "en": "Turn the pack over and read where it comes from.",
+      "ar": "اقلب العلبة واقرأ من أين جاءت.",
+      "ar_f": "اقلبي العلبة واقرئي من أين جاءت."
+    },
+    "find-palestinian": {
+      "layer": "child",
+      "en": "Look for products made by Palestinian farmers and makers.",
+      "ar": "ابحث عن منتجات صنعها مزارعون وحِرفيّون فلسطينيّون.",
+      "ar_f": "ابحثي عن منتجات صنعها مزارعون وحِرفيّون فلسطينيّون."
+    },
+    "fair-trade": {
+      "layer": "child",
+      "en": "Fair trade means the farmer is paid fairly for their work.",
+      "ar": "التجارة العادلة تعني أن يأخذ المزارع أجرًا عادلًا على عمله."
+    },
+    "barcode-myth": {
+      "layer": "adult",
+      "en": "A barcode's first digits show where a company registered the code, not always where the product was made.",
+      "ar": "أوّل أرقام الباركود تدلّ على البلد الذي سجّلت فيه الشركة الرمز، لا دائمًا على مكان صنع المنتج."
+    }
+  }
+}

@@ -5,6 +5,7 @@
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
-    "check": "node tools/check-content.mjs"
+    "check": "node tools/check-content.mjs",
+    "unity:export": "node tools/check-content.mjs && node tools/export-unity.mjs"
   }
 }

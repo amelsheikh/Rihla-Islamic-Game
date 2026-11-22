@@ -1,0 +1,24 @@
+{
+    "name": "AlQuds.Editor",
+    "rootNamespace": "AlQuds.EditorTools",
+    "references": [
+        "AlQuds.Runtime",
+        "Rihla.Core.Runtime",
+        "Rihla.Core.Editor",
+        "CesiumForUnity",
+        "Unity.Mathematics"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Newtonsoft.Json.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

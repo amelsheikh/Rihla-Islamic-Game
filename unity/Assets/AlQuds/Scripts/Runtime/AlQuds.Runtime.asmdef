@@ -1,0 +1,21 @@
+{
+    "name": "AlQuds.Runtime",
+    "rootNamespace": "AlQuds",
+    "references": [
+        "Rihla.Core.Runtime",
+        "CesiumForUnity",
+        "Unity.Mathematics",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Newtonsoft.Json.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

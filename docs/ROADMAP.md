@@ -6,9 +6,9 @@ review that must pass before that step is built. *Last revised 21 November 2026.
 | Step | What | Status |
 |---|---|---|
 | **M0a** | Repository: plan, rules, roadmap, content files and their checker, review list | Done 21 November 2026 |
-| **M0b** | Move Rihla's systems into `com.rihla.core` inside the Rihla repository; Rihla still plays the same | Next |
-| **M0c** | The Unity project here, pulling `com.rihla.core`; it opens to a globe with the Arabic and English interface | |
-| **M0d** | Screenshots, FPS, report | |
+| **M0b** | Move Rihla's systems into `com.rihla.core` inside the Rihla repository; Rihla still plays the same | Done 21 November 2026 (`core-v0.1.0`; Rihla 80.4 FPS, as before) |
+| **M0c** | The Unity project here, pulling `com.rihla.core`; it opens to a globe with the Arabic and English interface | Done 21 November 2026 (R0_Globe, 306 FPS) |
+| **M0d** | Screenshots, FPS, report | Next (screenshots and FPS taken in M0c) |
 | M1a | Spin the globe and pick a home city | |
 | M1b | The home, Nana, Layla's letter and the olive-wood key | |
 | M1c | Nana's book of AlQuds (Rihla's storybook) | |

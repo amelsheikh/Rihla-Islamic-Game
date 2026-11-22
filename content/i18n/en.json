@@ -34,5 +34,21 @@
   "continue.f": "Continue",
   "story.prompt.f": "Choose your story",
   "story.friend.f": "I am a friend of AlQuds",
-  "letter.open.f": "Open the letter"
+  "letter.open.f": "Open the letter",
+  "m.menu": "Menu",
+  "m.continue": "Continue",
+  "m.change": "change",
+  "m.quit": "Quit the game",
+  "m.keysTitle": "Keys",
+  "m.keys": "Esc or M: this menu · L: English / Arabic · Q: picture Fast or Best · I: the box at the top narrow or full.",
+  "q.fast": "Picture: Fast",
+  "q.best": "Picture: Best",
+  "u.hudSmall": "Make this box smaller (I)",
+  "u.hudBig": "Show everything (I)",
+  "history": "History of this place",
+  "globe.homes": "Home cities on the globe",
+  "globe.coming": "Coming in M1",
+  "globe.comingSub": "Choosing your home city comes next.",
+  "u.hudSmall.f": "Make this box smaller (I)",
+  "u.hudBig.f": "Show everything (I)"
 }
