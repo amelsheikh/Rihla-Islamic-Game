@@ -13,7 +13,7 @@
       "url": "https://unity.pkg.cesium.com"
     },
     "com.rihla.core": {
-      "version": "https://github.com/amelsheikh/Rihla-Islamic-Game.git?path=unity/Packages/com.rihla.core#core-v0.1.0",
+      "version": "https://github.com/amelsheikh/Rihla-Islamic-Game.git?path=unity/Packages/com.rihla.core#core-v0.2.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
@@ -23,7 +23,7 @@
         "com.unity.nuget.newtonsoft-json": "3.2.1",
         "com.cesium.unity": "1.26.1"
       },
-      "hash": "fa3f8129dca7fc34bb55fa3867f04143840b3a96"
+      "hash": "0d113eb0390347d1838d980f1fbbe77b96d2f365"
     },
     "com.unity.burst": {
       "version": "2.0.0",
