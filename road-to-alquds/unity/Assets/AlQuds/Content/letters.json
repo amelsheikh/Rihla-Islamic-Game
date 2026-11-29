@@ -1,0 +1,45 @@
+{
+  "note": "Layla's letters, one per chapter. Fiction in her voice. Every fact a letter mentions is on NEEDS_REVIEW.md (H1, H2). Arabic speaks to the player: 'ar' for a boy, 'ar_f' for a girl.",
+  "letters": {
+    "first": {
+      "chapter": 0,
+      "layer": "child",
+      "from": { "en": "Layla, AlQuds", "ar": "ليلى، القدس" },
+      "lines": [
+        {
+          "en": "As-salamu alaykum, my new friend!",
+          "ar": "السلام عليكم يا صديقي الجديد!",
+          "ar_f": "السلام عليكم يا صديقتي الجديدة!"
+        },
+        {
+          "en": "My name is Layla. I am ten, and I live in the Old City of AlQuds, near Bab Hutta. From our roof I can see the golden Dome.",
+          "ar": "اسمي ليلى. عمري عشر سنوات، وأسكن في البلدة القديمة في القدس، قرب باب حطّة. من سطح بيتنا أرى القبّة الذهبيّة."
+        },
+        {
+          "en": "Inside this letter is a little olive-wood key. It is a copy of my great-grandfather's key. He kept it from his home in Lifta, a village near AlQuds, after his family had to leave it in 1948. Jiddo says we never forget where we come from.",
+          "ar": "في هذه الرسالة مفتاح صغير من خشب الزيتون. إنّه نسخة عن مفتاح جدّ أبي، حمله من بيته في لِفتا، قرية قرب القدس، بعد أن اضطُرّت عائلته إلى تركها سنة ١٩٤٨. يقول جدّي إنّنا لا ننسى من أين جئنا."
+        },
+        {
+          "en": "And a leaf from the olive tree in our courtyard. Smell it!",
+          "ar": "وورقة من شجرة الزيتون في ساحة بيتنا. شُمَّها!",
+          "ar_f": "وورقة من شجرة الزيتون في ساحة بيتنا. شُمّيها!"
+        },
+        {
+          "en": "Have you ever prayed in al-Aqsa? Jiddo says every Muslim in the world has a share in it.",
+          "ar": "هل صلّيتَ يومًا في الأقصى؟ يقول جدّي إنّ لكلّ مسلم في العالم نصيبًا فيه.",
+          "ar_f": "هل صلّيتِ يومًا في الأقصى؟ يقول جدّي إنّ لكلّ مسلم في العالم نصيبًا فيه."
+        },
+        {
+          "en": "Come, and I will show you my city. Write back soon!",
+          "ar": "تعالَ، وسأريك مدينتي. اكتب لي قريبًا!",
+          "ar_f": "تعالَي، وسأريكِ مدينتي. اكتبي لي قريبًا!"
+        },
+        {
+          "en": "Your friend, Layla",
+          "ar": "صديقتك، ليلى",
+          "ar_f": "صديقتكِ، ليلى"
+        }
+      ]
+    }
+  }
+}

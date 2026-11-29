@@ -1,0 +1,32 @@
+node_modules/
+dist/
+dist-single/
+.vite/
+*.log
+.DS_Store
+playwright-report/
+test-results/
+tools/.cache/
+
+# Unity (unity/ is the Unity 6 project)
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Ll]ogs/
+unity/[Uu]ser[Ss]ettings/
+unity/[Bb]uild/
+unity/[Bb]uilds/
+unity/*.csproj
+unity/*.sln
+unity/.vs/
+unity/Assets/AlQuds/Built/
+unity/Assets/AlQuds/Built.meta
+Builds/
+unity/.vscode/
+unity/*.slnx
+# API keys stay on this PC, never in git
+unity/Assets/StreamingAssets/google_maps_key.txt
+unity/Assets/StreamingAssets/google_maps_key.txt.meta
+unity/Assets/StreamingAssets/cesium_ion_token.txt
+unity/Assets/StreamingAssets/cesium_ion_token.txt.meta
+.env

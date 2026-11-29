@@ -56,3 +56,21 @@ Nothing on this list is treated as settled.
 | R6 | All Arabic text (interface, story, journal) was written by the developer, including the Unity interface's new strings (`u.*` keys in `content/i18n/ar.json`: key hints, "Al-Quds today", كم and م). In Arabic the game shows Western digits as Eastern Arabic ones and the separator "·" as "—" (it looks like the zero ٠). | Needs review by a native reader. |
 | R7 | Surah Al-Isra 17:1 on the first journal page: the Arabic text, and the English meaning, which was written for this game and should be replaced by a published translation. | To be reviewed by a scholar. |
 | R8 | The hadith "Do not set out on a journey except to three mosques" (Sahih al-Bukhari 1189, Sahih Muslim 1397) in `content/religious_texts.json`, shown in the history of Al-Qibli Mosque: the Arabic wording, references and the English meaning. | To be reviewed by a scholar. |
+
+## The joined story (29 November 2026)
+
+New claims from the joined plan (`docs/PLAN.md`). None is used in the game until it has a source and a reviewer's
+check. Road to AlQuds's own items (R1-R9, H1-H13, D1-D4, T1-T3, L1-L2, S1-S5) stay in `road-to-alquds/NEEDS_REVIEW.md`
+until the content is merged (P0a). Rihla's H5 (the ancestor's era) is answered by the joined story: Zaynab travels
+about 1910 and is Layla's great-great-grandmother.
+
+| # | Item | Status |
+|---|---|---|
+| J1 | Huda: Palestinians who live in the West Bank, such as in Ariha, usually need an Israeli permit to enter Jerusalem and pray in al-Aqsa, and such permits are often refused or limited; Ariha is less than an hour's drive from al-Aqsa. | Source (for example UN OCHA) and date it in `today.json` |
+| J2 | The Land in Bloom, about 1910: Yafa's port and orange exports; Nablus olive-oil soap works; al-Khalil's glass; regional tatreez; Muslim, Christian and Jewish neighbours in the cities. | Confirm each with a historian and a source |
+| J3 | Cities of Light, 1930s and 40s: Palestinian newspapers, schools, cinemas, factories and the railway in Yafa and other cities; Lifta's stonemasons and its stone houses. | Confirm each; choose which to show |
+| J4 | The Year of the Keys, 1948: families left their homes and could not return; many kept their keys. Adult layer: the number of refugees and of villages emptied, from a cited source. | Confirm with PalQuest or the Palestinica and UN sources |
+| J5 | Holding On, 1948 to 1967 and after: schools in refugee camps (UNRWA), tatreez sewn to earn a living, 1967 in the Old City. | Confirm each |
+| J6 | The family (Zaynab, Khalil, Ibrahim, Layla's parents, Layla, Huda) is fiction set in real places and times; it must never be presented as real people. | The owner to approve |
+| J7 | The well-being defaults (how long a session, a time of day): set from published guidance on children's screen use, such as the WHO's and the American Academy of Pediatrics'. | Find and cite the guidance before setting defaults |
+| J8 | Flash safety: follow WCAG 2.3.1 (no more than three flashes in any one second). | Confirm the wording from the W3C's page |

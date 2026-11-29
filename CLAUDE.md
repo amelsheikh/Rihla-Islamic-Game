@@ -1,16 +1,33 @@
-# Rihla: Roads Without Borders — standing instructions
+# Rihla and the Road to AlQuds (one game) — standing instructions
 
-- The full game brief is `docs/GAME_BRIEF.md`. Part A is the master brief; Part B lists the phases.
-- `docs/OWNER_GUIDE.md` is the owner's own checklist; read it for context, but don't treat it as tasks.
-- At the start of every session read `docs/GAME_BRIEF.md`, then `DESIGN.md` and `NEEDS_REVIEW.md` if they exist, then `docs/ROADMAP.md` (the objectives and the plan ahead) and `docs/PROGRESS.md` to see which phase we're on. Keep the roadmap's status column current.
-- Do only the phase the owner asks for. End every phase with a playable build, screenshots and FPS numbers, as section 9 of the brief describes.
-- Keep `docs/PROGRESS.md` updated: the phase completed, what works, known issues, and what comes next.
-- Commit with clear messages and push before ending a session; cloud sessions are temporary.
-- Religious and cultural guidelines in section 5 of the brief are strict and never optional.
-- Never invent historical or religious facts; add uncertain ones to `NEEDS_REVIEW.md`.
-- **Direction (current):** the game is moving to **Unity 6**, run on a rented cloud Windows PC with a graphics card, because the browser build reached its limit. Read `docs/ENGINE_SETUP.md` (setup and Phase E0) and `docs/STORY.md` (the story and the owner's decisions in section 8) before doing anything. The owner's purpose is to teach their children about their historical home and Islamic history, so teaching content comes first. Show every place both as it was and as it is now.
-- The browser build (`src/`, `index.html`) stays as the prototype for story and teaching content; do not delete it.
-- Free assets come from Poly Haven (CC0); record every asset, free or bought, in `ASSETS.md`.
-- History content lives in `content/history.json`; list every date and claim in `NEEDS_REVIEW.md` until checked.
-- Reference works for checking history and places are listed in `docs/SOURCES.md` (among them the Palestinica the owner named).
-- Shared code lives in `unity/Packages/com.rihla.core` (assemblies Rihla.Core.Runtime and Rihla.Core.Editor), used by Road to AlQuds through a git URL; per-game paths come from `CoreConfig`. Tag each release `core-vX.Y.Z`.
+Rihla (*Roads Without Borders*) and Road to AlQuds (الطريق إلى القدس) are now **one game** (the owner's decision,
+29 November 2026). Working title: *Rihla: The Road to AlQuds* (the owner still chooses the final title).
+
+- **Read first, every session:** `docs/PLAN.md` (the joined plan and the owner's decisions), `docs/ROADMAP.md` (the
+  phases and their status), `docs/TONE.md` (tone and cause rules), `NEEDS_REVIEW.md` and
+  `road-to-alquds/NEEDS_REVIEW.md`, then the latest entry of `docs/PROGRESS.md`. The full refined plan the owner
+  approved is the Claude Doc linked from `docs/PLAN.md`.
+- **The owner (AbdAllah) reviews every step.** Do only the step the owner asks for. End every step with a playable
+  build, screenshots in English and Arabic, and FPS numbers; then update `docs/PROGRESS.md` and the roadmap's status.
+- **Engine: Unreal Engine 5**, in `unreal/` (from phase U0), on the owner's Shadow cloud PC with a graphics card,
+  driven through Remote Control. Target 60 FPS at 1080p on an RTX 4060-class card at default settings.
+- **The Unity projects are the reference, not the product.** `unity/` (Rihla) and `road-to-alquds/unity/` (the M1
+  prologue) are kept as they are; their last state is Rihla `main` at 459d4b9 and road-to-alquds `main` at 85c3937. Don't develop them further. The shared
+  package `com.rihla.core` is no longer extended. The browser prototype (`src/`, `index.html`) also stays.
+- **Rules that are never optional:**
+  - The tone and cause rules in `docs/TONE.md`.
+  - The religious and cultural guidelines (section 5 of `docs/GAME_BRIEF.md`). Never depict or voice a prophet, a
+    Companion or the family of the Prophet ﷺ. Quote Quran and hadith exactly, with references, only from the
+    religious texts in `content/`.
+  - Never invent historical, religious, legal or current facts. Every claim the game teaches goes into
+    `NEEDS_REVIEW.md` with its source before it is used. Current events live only in a dated `today.json`.
+- **Content is data**, in English and Arabic, never hard-coded. New Arabic that speaks to the player needs a feminine
+  form too. Until the two content folders are merged (phase P0), Rihla's is `content/` and Road to AlQuds's is
+  `road-to-alquds/content/` (checked with `npm run check` there).
+- **Well-being rules** (from the plan): no ads, purchases, streaks, timers or notifications; no chat; no personal
+  data leaves the device; no flashing light; parent-set play time.
+- Free assets from Poly Haven and ambientCG (CC0); check any other licence first; record every asset in `ASSETS.md`.
+  Never commit API keys or tokens (the Cesium ion token file stays git-ignored).
+- Reference works for history and places: `docs/SOURCES.md`.
+- Commit with clear messages and push before ending a session; cloud sessions are temporary. Work on a branch and
+  open a pull request for the owner's review.

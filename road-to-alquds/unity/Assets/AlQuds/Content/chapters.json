@@ -1,0 +1,48 @@
+{
+  "note": "The chapters in order. ChapterDirector reads this file. 'scenes' name Unity scenes; scenes marked 'core' are rebuilt from com.rihla.core's builders. Status is for the roadmap only.",
+  "chapters": [
+    {
+      "id": "c0-letter", "number": 0, "status": "planned",
+      "title": { "en": "The Letter", "ar": "الرسالة" },
+      "summary": { "en": "A letter from Layla in AlQuds, and Nana's book of the blessed city.", "ar": "رسالة من ليلى في القدس، وكتاب الجدّة عن المدينة المباركة." },
+      "scenes": ["R0_Globe", "R1_Home"],
+      "letter": "first"
+    },
+    {
+      "id": "c1-where-i-am", "number": 1, "status": "planned",
+      "title": { "en": "Where I Am", "ar": "حيث أكون" },
+      "summary": { "en": "Help AlQuds from home: learn and teach, shop mindfully, raise funds, speak kindly.", "ar": "نصرة القدس من البيت: التعلّم والتعليم، والشراء بوعي، وجمع التبرّعات، والكلام بلطف." },
+      "scenes": ["R1_Home"]
+    },
+    {
+      "id": "c2-road-out", "number": 2, "status": "planned",
+      "title": { "en": "The Road Out", "ar": "الطريق" },
+      "summary": { "en": "By air, land or sea to Jordan.", "ar": "جوًّا أو برًّا أو بحرًا إلى الأردن." },
+      "scenes": ["R0_Globe", "R2_Airport", "R2_Boat"]
+    },
+    {
+      "id": "c3-so-close", "number": 3, "status": "planned",
+      "title": { "en": "So Close", "ar": "قريبًا جدًّا" },
+      "summary": { "en": "Amman, a refugee camp, and Palestine seen from across the river.", "ar": "عمّان، ومخيّم للّاجئين، وفلسطين تُرى من الضفّة الأخرى للنهر." },
+      "scenes": ["R3_Amman", "R3_Camp", "R3_UmmQais"]
+    },
+    {
+      "id": "c4-crossing", "number": 4, "status": "planned",
+      "title": { "en": "The Crossing", "ar": "العبور" },
+      "summary": { "en": "The bridge, Ariha, and the road up to AlQuds.", "ar": "الجسر، وأريحا، والطريق صعودًا إلى القدس." },
+      "scenes": ["R4_Bridge", "core:Ariha", "core:JerichoRoad"]
+    },
+    {
+      "id": "c5-alquds", "number": 5, "status": "planned",
+      "title": { "en": "AlQuds", "ar": "القدس" },
+      "summary": { "en": "Layla's city on foot, then and now, and Fajr in al-Aqsa.", "ar": "مدينة ليلى سيرًا على الأقدام، بين الأمس واليوم، وصلاة الفجر في الأقصى." },
+      "scenes": ["core:AlQudsWalk"]
+    },
+    {
+      "id": "epilogue", "number": 6, "status": "planned",
+      "title": { "en": "The Road Continues", "ar": "الطريق مستمرّ" },
+      "summary": { "en": "Home again, with Layla's reply.", "ar": "العودة إلى البيت، ومعك ردّ ليلى." },
+      "scenes": ["R1_Home"]
+    }
+  ]
+}
