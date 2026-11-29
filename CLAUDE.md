@@ -12,7 +12,7 @@ Rihla (*Roads Without Borders*) and Road to AlQuds (الطريق إلى القد
 - **Engine: Unreal Engine 5**, in `unreal/` (from phase U0), on the owner's Shadow cloud PC with a graphics card,
   driven through Remote Control. Target 60 FPS at 1080p on an RTX 4060-class card at default settings.
 - **The Unity projects are the reference, not the product.** `unity/` (Rihla) and `road-to-alquds/unity/` (the M1
-  prologue) are kept as they are; tags `unity-final` mark their last state. Don't develop them further. The shared
+  prologue) are kept as they are; their last state is Rihla `main` at 459d4b9 and road-to-alquds `main` at 85c3937. Don't develop them further. The shared
   package `com.rihla.core` is no longer extended. The browser prototype (`src/`, `index.html`) also stays.
 - **Rules that are never optional:**
   - The tone and cause rules in `docs/TONE.md`.

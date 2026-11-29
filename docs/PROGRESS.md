@@ -33,7 +33,7 @@
 The owner approved the refined plan and asked for the two games to be joined, here and on GitHub.
 
 - Road to AlQuds's M1 pull requests were merged first (road-to-alquds #2, Rihla #2), so both Unity projects are on
-  `main` as they last stood. Both mains are tagged `unity-final`.
+  `main` as they last stood. Their last states: Rihla `main` at 459d4b9, road-to-alquds `main` at 85c3937.
 - Road to AlQuds was brought into `road-to-alquds/` with its full history (`git subtree`, from road-to-alquds
   `main` at 85c3937).
 - New: `docs/PLAN.md` (the joined plan), `docs/ROADMAP.md` (the joined phases; Rihla's old roadmap kept below it),
