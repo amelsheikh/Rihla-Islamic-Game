@@ -28,6 +28,21 @@
 | The box at the top can be made narrow | Done 20 November 2026 | Prototype `Builds/Rihla-prototype-2026-11-20b.zip` on the Desktop. A small – / + button in its corner (or I) and saved; see below |
 | Picture setting: Fast or Best | Done 20 November 2026 | Prototype `Builds/Rihla-prototype-2026-11-20.zip` on the Desktop. A button at the top (or Q) and Auto on first start. Fast on the laptop: **73.3 FPS** over the 15-minute drive (was 47.5); Best is for a graphics card: see below |
 
+## J0: the two games joined (29 November 2026)
+
+The owner approved the refined plan and asked for the two games to be joined, here and on GitHub.
+
+- Road to AlQuds's M1 pull requests were merged first (road-to-alquds #2, Rihla #2), so both Unity projects are on
+  `main` as they last stood. Both mains are tagged `unity-final`.
+- Road to AlQuds was brought into `road-to-alquds/` with its full history (`git subtree`, from road-to-alquds
+  `main` at 85c3937).
+- New: `docs/PLAN.md` (the joined plan), `docs/ROADMAP.md` (the joined phases; Rihla's old roadmap kept below it),
+  `docs/TONE.md` (moved from Road to AlQuds), a joined `CLAUDE.md` and `README.md`, and items J1-J8 in
+  `NEEDS_REVIEW.md`.
+- Nothing was built or run: no game files changed.
+
+Next: P0a, merging the two content folders, and U0 once the Shadow PC is set up.
+
 ## Phase 1a: what works
 
 - Real terrain from Al-Quds (about 715 m) down to the Dead Sea shore (about 390 m below sea level), with the

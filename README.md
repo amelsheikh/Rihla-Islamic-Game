@@ -1,14 +1,23 @@
-# Rihla: Roads Without Borders
+# Rihla: The Road to AlQuds (working title)
 
-An educational 3D driving game for children and adults. Players travel the roads of
-historical Palestine, Jordan, Lebanon and Egypt in the late Ottoman era (around 1910),
-learning the landscape, cities, history and Islamic heritage of the region.
+One game for children and their parents, joined from **Rihla: Roads Without Borders** and **Road to AlQuds**
+(الطريق إلى القدس) on 29 November 2026. A child anywhere in the world answers a letter from Layla in AlQuds,
+travels to her and prays Fajr with her in al-Aqsa. On the way, the pages of Layla's family book tell the story of
+Palestine and its people, from the land in bloom about 1910 to today.
 
-**Current state: realism pass R1.** A present-day drive from Al-Quds down to Ariha and the Dead Sea on real
-terrain, with photographic ground and stone, a modern road and car, sound, a story opening, the first
-journal page, and the history of the Dome of the Rock through time.
+**State:** the two games are joined in this repository; the next phases are pre-production and the move to
+Unreal Engine 5. The Unity work of both games is kept as the reference: Rihla's walk, drive, Ariha and Nabi Musa in
+`unity/`, and Road to AlQuds's prologue in `road-to-alquds/`.
 
-![Realism pass R1 screenshots](docs/screenshots/realism-r1.jpg)
+- The joined plan: [docs/PLAN.md](docs/PLAN.md)
+- Roadmap and status: [docs/ROADMAP.md](docs/ROADMAP.md)
+- Tone and cause rules: [docs/TONE.md](docs/TONE.md)
+- Road to AlQuds before the join: [road-to-alquds/README.md](road-to-alquds/README.md)
+
+## Rihla before the join
+
+Rihla is an educational 3D driving game set in the roads of historical Palestine, Jordan, Lebanon and Egypt in the
+late Ottoman era (around 1910). Its last state before the join was realism pass R1 and Chapter 1 work in Unity.
 
 - Game brief: [docs/GAME_BRIEF.md](docs/GAME_BRIEF.md)
 - Technical design: [DESIGN.md](DESIGN.md)

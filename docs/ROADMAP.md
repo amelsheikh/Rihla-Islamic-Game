@@ -1,10 +1,44 @@
-# Rihla: the roadmap
+# The roadmap (one game)
+
+The single page to check before each session. Every step ends with a build the owner can play, screenshots in
+English and Arabic, and FPS numbers. A ◆ marks a gate the owner (and reviewers) must pass before the next phase.
+The plan is `docs/PLAN.md`. *Last revised 29 November 2026.*
+
+| Step | What | Status |
+|---|---|---|
+| **J0** | Join the two games in this repository: Road to AlQuds in `road-to-alquds/` with its history; joined instructions, plan, roadmap and tone rules; both Unity projects tagged `unity-final` | Done 29 November 2026 (this pull request) |
+| **P0a** | Merge the two content folders into one `content/` (chapters, letters, places, religious texts, interface), with one checker | |
+| **P0b** | The story bible and the full script, English and Arabic with feminine forms, for chapters 0 to 5 and the ending; every new fact into `NEEDS_REVIEW.md` with a source | |
+| **P0c** | The art bible: mood boards, chapter colours, character sheets (Layla, Nana, Huda, Jiddo, Teta, Zaynab, Khalil, the player), place references | |
+| **P0d** | Find reviewers (scholar, Palestinian historian or educator, Arabic editor) and 10 test families; family play-test of the Unity M1 prologue for words and pacing. ◆ The owner approves the art bible and the script | |
+| **U0** | On the Shadow PC: Unreal 5, Cesium for Unreal, an `unreal/` project reading `content/`, Arabic and English text (17:1 with its marks), one character walking, the Fajr scene lit. ◆ The Fajr shot approved at 60 FPS | Waiting for the Shadow PC (the owner, 29 November) |
+| **VS** | Vertical slice: Chapter 0 at final quality (globe, home, walking, Nana, ka'ak, the key, the satchel, Nana's book, voices, music, well-being settings). ◆ 10 families play it; reviewers check it | |
+| **C1–C5, E** | Production: each chapter with its page from the past. ◆ A historian checks each page from the past before it is built; ◆ a scholar before Chapter 5 | |
+| **R** | Polish and release: the "Learn more" shelf, parent area, accessibility. ◆ Every review item closed | |
+| **Z** | Zaynab's open roads: free driving across the land as it was (Rihla's wider world), as a second part | |
+
+## Waiting on the owner
+
+- Set up the Shadow PC (Neo plan), then tell Claude it's on.
+- The final title; the names (Layla, Nana or Teta); how Gaza is shown; Yusuf and Maryam's role; the budget for a
+  character artist, voices and music; the default music setting.
+- From Rihla: how prayer is shown (with a scholar); which sources to use for the "then" views. Rihla's earlier
+  open question on drawing checkpoints and walls is now answered by the joined story, which shows today's struggles
+  at a child's level (`docs/TONE.md`).
+
+---
+
+# Before the join: Rihla's roadmap (history)
+
+Kept as it was on 19 November 2026. Its steps R4b, C1a-C1c, T1, G1 and C2 onwards are replaced by the table above;
+their work in Unity is the reference for chapters 1 and 4 and for Zaynab's roads.
+
 
 The single page to check before each session: why we are building this, where we are, and what comes next.
 Details of finished work are in `docs/PROGRESS.md`; the story is in `docs/STORY.md`.
 *Last revised 19 November 2026.*
 
-## 1. Why we are building it (the main objectives)
+### 1. Why we are building it (the main objectives)
 
 In the owner's words: *to teach my children, explore with them my historical home, and connect them to their roots
 and Islamic history*, in a game *so beautiful and realistic that it feels like visiting*.
@@ -21,7 +55,7 @@ Every piece of work should serve at least one of these, in this order:
    place, on foot, by car and from the air.
 6. **Respect, always.** The religious and cultural rules of the brief (section 5) are never optional.
 
-## 2. Where we are (19 November 2026)
+### 2. Where we are (19 November 2026)
 
 | Done | What it gives |
 |---|---|
@@ -37,7 +71,7 @@ The walk is about **10 minutes of play**. Chapter 1 as written in `docs/STORY.md
 detail (textures, objects, sky, colour), not heavy lighting. A graphics PC (rented or bought) is still the way to
 the last big step in realism; nothing in the project has to change to move to one.
 
-## 3. The plan ahead
+### 3. The plan ahead
 
 Each step ends with a build the owner can play, screenshots and FPS numbers.
 
@@ -55,7 +89,7 @@ Each step ends with a build the owner can play, screenshots and FPS numbers.
 The browser phases 1b to 7 in `docs/PROGRESS.md` are replaced by this plan. The earlier E4 (ways to travel) is
 now T1, after Chapter 1, so that teaching comes first; the owner can reorder.
 
-## 4. Waiting on the owner
+### 4. Waiting on the owner
 
 - How prayer is shown (the child prays; a scholar to advise on depicting it).
 - How present-day places are shown, and whether any place is left out for now (`docs/STORY.md` section 8, item 8).
@@ -63,7 +97,7 @@ now T1, after Chapter 1, so that teaching comes first; the owner can reorder.
 - Who reviews the religious texts, the history and the Arabic (`NEEDS_REVIEW.md`).
 - Whether to rent or buy a graphics PC, and when.
 
-## 5. Reviews needed before anyone outside the family plays
+### 5. Reviews needed before anyone outside the family plays
 
 `NEEDS_REVIEW.md` lists every date, claim and text still to check: 18 historical items, the feminine Arabic (L1),
 and 8 religious items. None is treated as settled.
