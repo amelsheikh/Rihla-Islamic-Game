@@ -1,0 +1,57 @@
+{
+  "note": "Every Quranic verse and hadith shown in the game lives in this one file so that a scholar can review all of it. Nothing here is final until 'reviewed' is true. The first two texts come from Rihla (content/religious_texts.json there).",
+  "texts": {
+    "isra-1": {
+      "kind": "quran",
+      "reference": "17:1",
+      "surah": {
+        "en": "Surah Al-Isra",
+        "ar": "سورة الإسراء"
+      },
+      "ar": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا ۚ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ",
+      "en": "Glory be to the One who took His servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa, whose surroundings We have blessed, to show him some of Our signs. He is the All-Hearing, the All-Seeing.",
+      "enNote": "The English gives the meaning only and was written for this game; replace it with a published translation chosen by the reviewer.",
+      "reviewed": false
+    },
+    "three-mosques": {
+      "kind": "hadith",
+      "reference": "Sahih al-Bukhari 1189; Sahih Muslim 1397",
+      "collection": {
+        "en": "Sahih al-Bukhari and Sahih Muslim",
+        "ar": "صحيح البخاريّ وصحيح مسلم"
+      },
+      "ar": "لَا تُشَدُّ الرِّحَالُ إِلَّا إِلَى ثَلَاثَةِ مَسَاجِدَ: الْمَسْجِدِ الْحَرَامِ، وَمَسْجِدِ الرَّسُولِ ﷺ، وَمَسْجِدِ الْأَقْصَى",
+      "en": "Do not set out on a journey except to three mosques: al-Masjid al-Haram, the Mosque of the Messenger ﷺ, and al-Masjid al-Aqsa.",
+      "enNote": "The English gives the meaning only and was written for this game; replace it with a published translation chosen by the reviewer.",
+      "reviewed": false
+    },
+    "qibla-2-144": {
+      "kind": "quran",
+      "reference": "2:144",
+      "excerpt": true,
+      "surah": {
+        "en": "Surah Al-Baqarah",
+        "ar": "سورة البقرة"
+      },
+      "ar": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ",
+      "en": "We have seen you turning your face towards the heaven, so We will turn you to a qibla that pleases you: so turn your face towards al-Masjid al-Haram.",
+      "enNote": "The English gives the meaning only and was written for this game; replace it with a published translation chosen by the reviewer. Opening of the verse only.",
+      "use": "Chapter 0: before this, Muslims faced Bayt al-Maqdis in prayer.",
+      "reviewed": false
+    },
+    "first-qibla": {
+      "kind": "hadith",
+      "reference": "Sahih al-Bukhari 40",
+      "excerpt": true,
+      "collection": {
+        "en": "Sahih al-Bukhari",
+        "ar": "صحيح البخاريّ"
+      },
+      "ar": "صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ سِتَّةَ عَشَرَ شَهْرًا أَوْ سَبْعَةَ عَشَرَ شَهْرًا",
+      "en": "He (the Prophet ﷺ) prayed facing Bayt al-Maqdis for sixteen or seventeen months.",
+      "enNote": "Excerpt from the narration of al-Bara' ibn 'Azib. Reference number and wording to be checked by the reviewer; the English gives the meaning only.",
+      "use": "Chapter 0: al-Aqsa was the first qibla.",
+      "reviewed": false
+    }
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "note": "R1_Home (M1b-M1d): what Nana and the player say, the objects, the satchel, the first journal page and the ending. {name} is the player's name. 'ar_f' is used when the player is a girl. Facts are on NEEDS_REVIEW.md.",
+  "people": {
+    "nana": {
+      "en": "Nana",
+      "ar": "نانا"
+    }
+  },
+  "when": {
+    "en": "Saturday, after weekend school",
+    "ar": "يوم السبت، بعد مدرسة نهاية الأسبوع"
+  },
+  "lines": {
+    "arrive": [
+      {
+        "who": "nana",
+        "en": "As-salamu alaykum, {name}! How was weekend school?",
+        "ar": "السلام عليكم يا {name}! كيف كانت مدرسة نهاية الأسبوع؟"
+      },
+      {
+        "who": "me",
+        "en": "Wa alaykum as-salam, Nana! Look, a letter came for me from the pen-pal programme!",
+        "ar": "وعليكم السلام يا نانا! انظري، وصلتني رسالة من برنامج أصدقاء المراسلة!"
+      },
+      {
+        "who": "nana",
+        "en": "A letter from AlQuds! Open it, my dear.",
+        "ar": "رسالة من القدس! افتحها يا حبيبي.",
+        "ar_f": "رسالة من القدس! افتحيها يا حبيبتي."
+      }
+    ],
+    "afterLetter": [
+      {
+        "who": "nana",
+        "en": "Something fell out of the envelope. Let us look.",
+        "ar": "سقط شيء من الظرف. لننظر إليه."
+      }
+    ],
+    "seesKey": [
+      {
+        "who": "nana",
+        "en": "A key... Many of our families kept keys like this one. They are a promise not to forget.",
+        "ar": "مفتاح... كثير من عائلاتنا حفظت مفاتيح مثل هذا. إنّها وعد بألّا ننسى."
+      },
+      {
+        "who": "nana",
+        "en": "Do you see the photo on my shelf? Long ago, before you were born, I prayed in al-Aqsa.",
+        "ar": "هل ترى الصورة على رفّي؟ منذ زمن بعيد، قبل أن تولد، صلّيتُ في الأقصى.",
+        "ar_f": "هل ترين الصورة على رفّي؟ منذ زمن بعيد، قبل أن تولدي، صلّيتُ في الأقصى."
+      },
+      {
+        "who": "me",
+        "en": "Will you tell me about it, Nana?",
+        "ar": "هل تحكين لي عنه يا نانا؟"
+      },
+      {
+        "who": "nana",
+        "en": "Come and sit with me. I have a book about AlQuds.",
+        "ar": "تعالَ واجلس بجانبي. عندي كتاب عن القدس.",
+        "ar_f": "تعالَي واجلسي بجانبي. عندي كتاب عن القدس."
+      }
+    ],
+    "afterBook": [
+      {
+        "who": "nana",
+        "en": "Layla's school needs books and pencils. Let us ask your friends to write letters and give what they can.",
+        "ar": "مدرسة ليلى تحتاج إلى كتب وأقلام. لنطلب من أصدقائك أن يكتبوا رسائل ويقدّموا ما يستطيعون."
+      },
+      {
+        "who": "nana",
+        "en": "And I will sew you a satchel to carry it all, with tatreez like my mother's.",
+        "ar": "وسأخيط لك حقيبة تحمل فيها كلّ ذلك، مطرّزة مثل تطريز أمّي.",
+        "ar_f": "وسأخيط لكِ حقيبة تحملين فيها كلّ ذلك، مطرّزة مثل تطريز أمّي."
+      }
+    ],
+    "satchel": [
+      {
+        "who": "nana",
+        "en": "Here it is. Keep Layla's letter and the key in it, and every gift we gather.",
+        "ar": "ها هي. احفظ فيها رسالة ليلى والمفتاح، وكلّ هديّة نجمعها.",
+        "ar_f": "ها هي. احفظي فيها رسالة ليلى والمفتاح، وكلّ هديّة نجمعها."
+      }
+    ]
+  },
+  "goals": {
+    "openLetter": {
+      "en": "Open Layla's letter",
+      "ar": "افتح رسالة ليلى",
+      "ar_f": "افتحي رسالة ليلى"
+    },
+    "lookObjects": {
+      "en": "Look at the key and the leaf",
+      "ar": "انظر إلى المفتاح والورقة",
+      "ar_f": "انظري إلى المفتاح والورقة"
+    },
+    "openBook": {
+      "en": "Sit with Nana and open her book",
+      "ar": "اجلس مع نانا وافتح كتابها",
+      "ar_f": "اجلسي مع نانا وافتحي كتابها"
+    },
+    "openSatchel": {
+      "en": "Open your satchel (S)",
+      "ar": "افتح حقيبتك (S)",
+      "ar_f": "افتحي حقيبتك (S)"
+    },
+    "writeBack": {
+      "en": "Write back to Layla",
+      "ar": "اكتب ردًّا إلى ليلى",
+      "ar_f": "اكتبي ردًّا إلى ليلى"
+    }
+  },
+  "hints": {
+    "click": {
+      "en": "Click it, or press E",
+      "ar": "انقر عليه، أو اضغط E",
+      "ar_f": "انقري عليه، أو اضغطي E"
+    },
+    "next": {
+      "en": "Space or click to go on",
+      "ar": "المسافة أو النقر للمتابعة"
+    }
+  },
+  "letterPage": {
+    "title": {
+      "en": "A letter from Layla",
+      "ar": "رسالة من ليلى"
+    },
+    "to": {
+      "en": "To {name}",
+      "ar": "إلى {name}"
+    }
+  },
+  "objects": {
+    "key": {
+      "name": {
+        "en": "The olive-wood key",
+        "ar": "مفتاح خشب الزيتون"
+      },
+      "text": {
+        "en": "A small key carved from olive wood, smooth and warm in your hand. It is a copy of the real key Layla's great-grandfather kept from his home in Lifta.",
+        "ar": "مفتاح صغير منحوت من خشب الزيتون، أملس ودافئ في يدك. إنّه نسخة عن المفتاح الحقيقيّ الذي حفظه جدّ والد ليلى من بيته في لِفتا."
+      }
+    },
+    "leaf": {
+      "name": {
+        "en": "The olive leaf",
+        "ar": "ورقة الزيتون"
+      },
+      "text": {
+        "en": "A silver-green leaf from the olive tree in Layla's courtyard. Olive trees can live for hundreds of years.",
+        "ar": "ورقة خضراء فضّيّة من شجرة الزيتون في ساحة بيت ليلى. وقد تعيش أشجار الزيتون مئات السنين."
+      }
+    },
+    "photo": {
+      "name": {
+        "en": "Nana's photo",
+        "ar": "صورة نانا"
+      },
+      "text": {
+        "en": "The Dome of the Rock, in al-Aqsa. Nana has kept this photo on her shelf for many years.",
+        "ar": "قبّة الصخرة في الأقصى. تحتفظ نانا بهذه الصورة على رفّها منذ سنين طويلة."
+      }
+    }
+  },
+  "satchel": {
+    "title": {
+      "en": "My satchel",
+      "ar": "حقيبتي"
+    },
+    "intro": {
+      "en": "Nana sewed it for you. It will carry Layla's letter, the key, and the gifts for her school.",
+      "ar": "خاطتها لك نانا. ستحمل رسالة ليلى والمفتاح والهدايا لمدرستها.",
+      "ar_f": "خاطتها لكِ نانا. ستحمل رسالة ليلى والمفتاح والهدايا لمدرستها."
+    },
+    "made": {
+      "en": "Nana's satchel",
+      "ar": "حقيبة نانا"
+    },
+    "madeSub": {
+      "en": "Press S or the Satchel button to open it",
+      "ar": "اضغط S أو زرّ الحقيبة لفتحها",
+      "ar_f": "اضغطي S أو زرّ الحقيبة لفتحها"
+    },
+    "evening": {
+      "en": "That evening, Nana sews.",
+      "ar": "في ذلك المساء، تخيط نانا."
+    },
+    "empty": {
+      "en": "Gifts for Layla's school will go here.",
+      "ar": "هنا ستوضع الهدايا لمدرسة ليلى."
+    }
+  },
+  "journal": {
+    "title": {
+      "en": "My journal, page 1: AlQuds",
+      "ar": "دفتري، الصفحة ١: القدس"
+    },
+    "intro": {
+      "en": "What I learned today, with Nana:",
+      "ar": "ما تعلّمته اليوم مع نانا:"
+    },
+    "facts": [
+      {
+        "en": "Al-Masjid al-Aqsa is the whole blessed place, not just one building.",
+        "ar": "المسجد الأقصى هو المكان المبارك كلّه، لا مبنى واحد فقط."
+      },
+      {
+        "en": "On the Night Journey, the Prophet ﷺ was taken from Makkah to al-Aqsa.",
+        "ar": "في ليلة الإسراء أُسري بالنبيّ ﷺ من مكّة إلى الأقصى."
+      },
+      {
+        "en": "Al-Aqsa was the first qibla of the Muslims.",
+        "ar": "الأقصى أولى القبلتين."
+      },
+      {
+        "en": "Many Palestinian families kept the keys of the homes they had to leave in 1948.",
+        "ar": "حفظت عائلات فلسطينيّة كثيرة مفاتيح البيوت التي اضطُرّت إلى تركها سنة ١٩٤٨."
+      },
+      {
+        "en": "Our quarrel is with injustice, not with any religion.",
+        "ar": "خصومتنا مع الظلم، لا مع أيّ دين."
+      }
+    ],
+    "verse": "isra-1"
+  },
+  "ending": {
+    "title": {
+      "en": "The end of the prologue",
+      "ar": "نهاية المقدّمة"
+    },
+    "text": {
+      "en": "You have Layla's letter, her key, and Nana's satchel. Next: write back to Layla, and help AlQuds from where you are.",
+      "ar": "معك رسالة ليلى ومفتاحها وحقيبة نانا. والآن: اكتب ردًّا إلى ليلى، وانصر القدس من حيث أنت.",
+      "ar_f": "معكِ رسالة ليلى ومفتاحها وحقيبة نانا. والآن: اكتبي ردًّا إلى ليلى، وانصري القدس من حيث أنتِ."
+    },
+    "next": {
+      "en": "Chapter 1, Where I Am: coming next",
+      "ar": "الفصل الأوّل، حيث أكون: قريبًا"
+    },
+    "again": {
+      "en": "Back to the globe",
+      "ar": "العودة إلى الكرة الأرضيّة"
+    }
+  }
+}

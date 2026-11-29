@@ -1,0 +1,4 @@
+{
+  "note": "The only place for current events (docs/TONE.md rule 8). Every item needs: id, layer ('child' or 'adult'), asOf (YYYY-MM-DD), source (a URL or a named publication), en, ar, and reviewed (false until checked). Items are added in M2 to M5 as chapters need them; nothing is used before review.",
+  "items": []
+}

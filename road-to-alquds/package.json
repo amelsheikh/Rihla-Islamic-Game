@@ -1,0 +1,11 @@
+{
+  "name": "road-to-alquds",
+  "private": true,
+  "description": "Road to AlQuds: content checks and tools. The game itself is the Unity project in unity/.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node tools/check-content.mjs",
+    "unity:export": "node tools/check-content.mjs && node tools/export-unity.mjs"
+  }
+}
