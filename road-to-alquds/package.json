@@ -1,11 +1,10 @@
 {
   "name": "road-to-alquds",
   "private": true,
-  "description": "Road to AlQuds: content checks and tools. The game itself is the Unity project in unity/.",
+  "description": "Road to AlQuds before the join: kept as a reference. Its content and checker moved to the root (npm run check there).",
   "type": "module",
-  "engines": { "node": ">=22" },
-  "scripts": {
-    "check": "node tools/check-content.mjs",
-    "unity:export": "node tools/check-content.mjs && node tools/export-unity.mjs"
-  }
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {}
 }
