@@ -74,4 +74,70 @@ Known issues:
 - Google's 3D tiles through the free Cesium ion tier are for non-commercial use ("Upgrade for commercial use" shows in
   the credits), as in Rihla.
 
-Next: M0d (the report to the owner), then M1a: spin the globe and pick a home city.
+Next (done): M1, below.
+
+## M1: The Letter, the prologue (22 November 2026)
+
+Done on the owner's PC (Intel HD graphics), branch `m1-letter`, with the shared core at **`core-v0.2.0`** (Rihla's branch
+`core-0.2`: the home room kit made public, long storybook pages in smaller letters; Rihla unchanged). Every word is in
+`content/` (`home.json`, `nanabook.json`, `letters.json`, `i18n`) in English and Arabic, with feminine forms.
+
+**M1a, choosing** (R0_Globe). "Begin the journey" asks, one card at a time beside the globe (on the left in Arabic):
+boy or girl *first*, so every later Arabic line follows it (`ar_f` and `.f`); a name (the default Adam or Amina is
+kept if the player just goes on); the home city, by clicking a pin or from the list, after which the globe turns to
+face it; "My family comes from Palestine" or "I am a friend of AlQuds"; and who is playing, a child (family mode) or a
+teenager or adult (explorer mode). Back goes one card back. The answers are saved in a profile (`Profile.cs`, this
+game's PlayerPrefs; a girl also sets the core save's hero to "maryam", which is how the core picks feminine Arabic).
+AlQuds is not a choosable home. City names no longer overlap: names are placed most important first (the chosen city,
+the one under the pointer, AlQuds, the rest), each below, above or beside its pin, and a name that would cover another
+or the cards is left out until the pointer is over it.
+
+**M1b, home** (R1_Home, menu *Road to AlQuds > Build R1 Home*, built with the core's room kit). A modest, cosy living
+room that could be in any city: a sofa, a low table on a rug, a shelf with books and Nana's photo of the Dome, a window
+onto an afternoon garden, an embroidered tatreez frame, a desk. Nana sits on the sofa in a dark thob with tatreez and a
+white veil; the player stands by the table (a boy or a girl, as chosen). Birds and a breeze at the window. The story:
+"Your home in London, Saturday, after weekend school"; Nana's greeting; the goal box and a golden arrow over the
+envelope ("click it, or press E"); Layla's letter as a page in hand-written style ("To Adam/Amina", every line from
+`letters.json`); the olive-wood key and the olive leaf on the table, turning slowly, each with its page; Nana sees the
+key, then her photo of the Dome ("long ago, before you were born, I prayed in al-Aqsa").
+
+**M1c, Nana's book** (the core's StoryBook, with the map from Rihla's book). Ten short pages for a 7-year-old: al-Masjid
+al-Aqsa is the whole blessed place; the Night Journey with 17:1; the first qibla with 2:144 and the narration of
+al-Bara' (Sahih al-Bukhari 40); 'Umar ibn al-Khattab, may Allah be pleased with him; the Dome of the Rock; Salah al-Din,
+1187; Sultan Suleiman's walls; the keys of 1948 (Lifta); from 1967 to today; and Nana's promise, "Our quarrel is with
+injustice, not with any religion", with the satchel for Layla's school. Explorer mode adds a line on three pages (1099
+and the Crusaders, the Nakba, Resolution 2334). Verses and the narration come only from `religious_texts.json`, with
+their references; in English the meaning follows. No prophet or Companion is shown or voiced. No violence: loss is told
+through homes left and keys kept.
+
+**M1d, the satchel and the journal.** "That evening, Nana sews": the satchel appears on her lap, in red cloth with a
+tatreez flap. It becomes the player's bag: the round tatreez **Satchel** button (bottom corner) or **S** opens it, with
+Layla's letter, the key and the leaf (each opens again), and "Gifts for Layla's school will go here". Then the first
+journal page (the core's Journal button stays from then on): five things learned and 17:1. Then the goal "Write back
+to Layla" at the desk, and the ending card: "Chapter 1, Where I Am: coming next", with "Back to the globe".
+
+Tests: `-autoplay` plays the whole prologue by itself (it answers each card, opens everything, turns every page);
+`-shotdir folder` saves a picture at each step; `-newgame`, `-arabic`, `-girl`, `-adult` set the profile.
+
+| Check | Result |
+|---|---|
+| Compile with `core-v0.2.0` pulled by git | 0 errors |
+| The whole prologue in the Windows build, by itself (`-newgame -autoplay`): English, boy, child mode | Every step to the ending card, 0 exceptions |
+| The same in Arabic, girl, explorer mode; and Arabic, boy | Every step, 0 exceptions; feminine forms throughout for the girl |
+| FPS, globe, 1280 x 720 (Fast) | **278-306** |
+| FPS, home, 1280 x 720 (Fast), whole prologue (about 7 minutes) | **94.4** average (lowest 10-second stretch 73.3) in English; **88.7** (71.8) in Arabic explorer mode |
+| Screenshots | `docs/screenshots/m1a-*`, `m1b-*`, `m1c-*`, `m1d-*` (`-en`, `-ar-girl`, and `-ar` for the boy where the Arabic differs) |
+
+New review items: R7-R9, H7-H13, S4, S5, and L1 extended (`NEEDS_REVIEW.md`).
+
+Known issues:
+- The player stands by the table through the whole scene and does not walk; the camera moves between views. The
+  people are the core's figures, simple shapes.
+- The letter is in Amiri italic, not a real handwriting typeface.
+- The core's buttons on the paper pages look grey (as in Rihla).
+- Nana's photo is the evening view of the Dome drawn by Rihla's builder, not a photograph.
+- Where many home cities sit close, some names show only under the pointer.
+- On this PC the import worker crashed once on DirectX 12 and froze the editor; `m_DesiredImportWorkerCount` is set to
+  0 in `unity/UserSettings/EditorUserSettings.asset` (not in git), as in Rihla's `docs/ENGINE_SETUP.md`.
+
+Next: the family play-test before M2 (the roadmap's ◆), then Chapter 1, Where I Am.

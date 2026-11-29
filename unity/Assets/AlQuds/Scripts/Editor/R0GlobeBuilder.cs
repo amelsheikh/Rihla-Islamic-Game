@@ -59,15 +59,32 @@ namespace AlQuds.EditorTools
 
             RihlaUIBuilder.AddContent();
             RihlaUIBuilder.AddUI();
+            AddGameContent();
 
             Directory.CreateDirectory(CoreConfig.Scenes);
             EditorSceneManager.SaveScene(scene, ScenePath);
-            EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(ScenePath, true) };
+            UpdateBuildSettings();
             Debug.Log("[AlQuds] R0 Globe built: " + ScenePath);
         }
 
         [MenuItem("Road to AlQuds/Build for Windows")]
-        public static void Windows() => RihlaBuild.BuildWindows(new[] { ScenePath }, "../Builds/Windows/RoadToAlQuds.exe");
+        public static void Windows() => RihlaBuild.BuildWindows(new[] { ScenePath, R1HomeBuilder.ScenePath }, "../Builds/Windows/RoadToAlQuds.exe");
+
+        /// <summary>The globe first, then the home: the scenes that exist.</summary>
+        public static void UpdateBuildSettings() =>
+            EditorBuildSettings.scenes = System.Linq.Enumerable.ToArray(System.Linq.Enumerable.Select(
+                System.Linq.Enumerable.Where(new[] { ScenePath, R1HomeBuilder.ScenePath }, File.Exists), p => new EditorBuildSettingsScene(p, true)));
+
+        /// <summary>This game's own content (home.json, nanabook.json, letters.json) beside the core's.</summary>
+        public static GameContent AddGameContent()
+        {
+            var c = new GameObject("Game content").AddComponent<GameContent>();
+            string dir = CoreConfig.Content;
+            c.home = AssetDatabase.LoadAssetAtPath<TextAsset>(dir + "home.json");
+            c.nanabook = AssetDatabase.LoadAssetAtPath<TextAsset>(dir + "nanabook.json");
+            c.letters = AssetDatabase.LoadAssetAtPath<TextAsset>(dir + "letters.json");
+            return c;
+        }
 
         /// <summary>The shared core's settings for this game (its folders, save key, and Rihla's menus off).</summary>
         public static void EnsureConfig()
