@@ -1,5 +1,8 @@
 # Rihla: The Lost Pages — story design (draft for the owner's review)
 
+> **Superseded for the joined game** by `docs/STORY_BIBLE.md` (28 December 2026). Kept as Rihla's history; its
+> chapters now serve as Zaynab's open roads.
+
 Status: **draft 1, with the owner's decisions in section 8**. Nothing here is built yet except where marked. Every historical or religious statement
 that ends up in the game goes into `NEEDS_REVIEW.md` first.
 

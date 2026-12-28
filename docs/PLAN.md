@@ -17,9 +17,13 @@ the Unreal move (https://claude.ai/artifact/ScvZrsnTTJvs5tCJGr22PF), and Rihla's
 | 29 Nov 2026 | The story tells **the story of Palestine and its people**: the vibrant cities and villages, their life and traditions, the industries before 1948, what happened, the struggles after, today's struggles, and the way to AlQuds. |
 | 29 Nov 2026 | The refined plan's recommendations: ages 9 to 13 with a parent; learning by doing; five places today built deeply; warm painterly realism; soothing traditional music with a family music setting; well-being and screen-safety measures. |
 
-Still open: the final title; the names (Layla, Nana or Teta); how Gaza is shown (recommended: letters and the adult
-layer only); Yusuf and Maryam as Layla's cousins or folded into the player's role; the budget for a character
-artist, voices and music; the default music setting.
+| 28 Dec 2026 | The names: **Layla**; the player's grandmother is **Nana**; Layla's grandmother is **Teta Amina**. |
+| 28 Dec 2026 | **Gaza** appears only in Layla's letters and the adult layer, dated in `today.json`. |
+| 28 Dec 2026 | **Yusuf and Maryam** are Layla's cousins, who join the trip near the end (Chapter 4 onwards). |
+| 28 Dec 2026 | Work that doesn't need Unreal comes first; the Shadow PC is subscribed only when the U0 look test is ready. |
+
+Still open: the final title; the budget for a character artist, voices and music; the default music setting; who
+the reviewers are. The story bible is `docs/STORY_BIBLE.md`.
 
 ## The story in one paragraph
 

@@ -8,10 +8,10 @@ The plan is `docs/PLAN.md`. *Last revised 29 November 2026.*
 |---|---|---|
 | **J0** | Join the two games in this repository: Road to AlQuds in `road-to-alquds/` with its history; joined instructions, plan, roadmap and tone rules; the last Unity states recorded (459d4b9 and 85c3937) | Done 29 November 2026 (this pull request) |
 | **P0a** | Merge the two content folders into one `content/` (chapters, letters, places, religious texts, interface), with one checker | Done 29 November 2026 (`npm run check`: 20 files) |
-| **P0b** | The story bible and the full script, English and Arabic with feminine forms, for chapters 0 to 5 and the ending; every new fact into `NEEDS_REVIEW.md` with a source | |
+| **P0b** | The story bible and the full script, English and Arabic with feminine forms, for chapters 0 to 5 and the ending; every new fact into `NEEDS_REVIEW.md` with a source | Story bible drafted 28 December 2026 (`docs/STORY_BIBLE.md`); the script next |
 | **P0c** | The art bible: mood boards, chapter colours, character sheets (Layla, Nana, Huda, Jiddo, Teta, Zaynab, Khalil, the player), place references | |
 | **P0d** | Find reviewers (scholar, Palestinian historian or educator, Arabic editor) and 10 test families; family play-test of the Unity M1 prologue for words and pacing. ◆ The owner approves the art bible and the script | |
-| **U0** | On the Shadow PC: Unreal 5, Cesium for Unreal, an `unreal/` project reading `content/`, Arabic and English text (17:1 with its marks), one character walking, the Fajr scene lit. ◆ The Fajr shot approved at 60 FPS | Waiting for the Shadow PC (the owner, 29 November) |
+| **U0** | On the Shadow PC: Unreal 5, Cesium for Unreal, an `unreal/` project reading `content/`, Arabic and English text (17:1 with its marks), one character walking, the Fajr scene lit. ◆ The Fajr shot approved at 60 FPS | The owner subscribes when the look test is ready to start (28 December) |
 | **VS** | Vertical slice: Chapter 0 at final quality (globe, home, walking, Nana, ka'ak, the key, the satchel, Nana's book, voices, music, well-being settings). ◆ 10 families play it; reviewers check it | |
 | **C1–C5, E** | Production: each chapter with its page from the past. ◆ A historian checks each page from the past before it is built; ◆ a scholar before Chapter 5 | |
 | **R** | Polish and release: the "Learn more" shelf, parent area, accessibility. ◆ Every review item closed | |
@@ -19,9 +19,9 @@ The plan is `docs/PLAN.md`. *Last revised 29 November 2026.*
 
 ## Waiting on the owner
 
-- Set up the Shadow PC (Neo plan), then tell Claude it's on.
-- The final title; the names (Layla, Nana or Teta); how Gaza is shown; Yusuf and Maryam's role; the budget for a
-  character artist, voices and music; the default music setting.
+- The Shadow PC (Neo plan), when Claude says U0 is ready to start.
+- The final title; the budget for a character artist, voices and music; the default music setting; the reviewers.
+- From the story bible: the default girl's name (Salma proposed) and renaming Ariha's fruit seller (Umm Yasir).
 - From Rihla: how prayer is shown (with a scholar); which sources to use for the "then" views. Rihla's earlier
   open question on drawing checkpoints and walls is now answered by the joined story, which shows today's struggles
   at a child's level (`docs/TONE.md`).
