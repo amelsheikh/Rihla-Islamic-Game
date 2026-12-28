@@ -28,6 +28,26 @@
 | The box at the top can be made narrow | Done 20 November 2026 | Prototype `Builds/Rihla-prototype-2026-11-20b.zip` on the Desktop. A small – / + button in its corner (or I) and saved; see below |
 | Picture setting: Fast or Best | Done 20 November 2026 | Prototype `Builds/Rihla-prototype-2026-11-20.zip` on the Desktop. A button at the top (or Q) and Auto on first start. Fast on the laptop: **73.3 FPS** over the 15-minute drive (was 47.5); Best is for a graphics card: see below |
 
+## P0a: one content folder (29 November 2026)
+
+- Road to AlQuds's content moved into `content/`: `chapters.json`, `letters.json`, `home.json`, `nanabook.json`,
+  `market.json`, `today.json`, and its `places.json` as `places_world.json` (Rihla's `places.json` keeps its name).
+- `religious_texts.json`: the two shared texts (17:1 and the three mosques) were identical; Road to AlQuds's two
+  (2:144 and Sahih al-Bukhari 40) were added. Four texts, all still awaiting a scholar's review.
+- `i18n`: the two games' keys joined. Six keys used different words in each game (`title`, `subtitle`, `start`,
+  `m.keys`, `journal`, `quality`); Rihla's keep the keys, Road to AlQuds's are under `alquds.`.
+- One checker for everything, `npm run check` at the root (`tools/check-content.mjs`, from Road to AlQuds), now
+  also accepting Rihla's lists of paragraphs and Arabic-only `.f` keys.
+- The Unity projects read their own exported copies, so neither changes. Road to AlQuds's old export script was
+  removed, so it can't empty the frozen copy by mistake.
+
+| Check | Result |
+|---|---|
+| `npm run check` | Content OK: 20 files; 4 religious texts awaiting review |
+| Browser prototype: `tsc --noEmit`, `vitest run` | No type errors; 5 of 5 tests pass |
+
+Next: P0b, the story bible and the full script.
+
 ## J0: the two games joined (29 November 2026)
 
 The owner approved the refined plan and asked for the two games to be joined, here and on GitHub.

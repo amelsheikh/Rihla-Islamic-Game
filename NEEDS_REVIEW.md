@@ -61,7 +61,7 @@ Nothing on this list is treated as settled.
 
 New claims from the joined plan (`docs/PLAN.md`). None is used in the game until it has a source and a reviewer's
 check. Road to AlQuds's own items (R1-R9, H1-H13, D1-D4, T1-T3, L1-L2, S1-S5) stay in `road-to-alquds/NEEDS_REVIEW.md`
-until the content is merged (P0a). Rihla's H5 (the ancestor's era) is answered by the joined story: Zaynab travels
+for now; their files are now in the root `content/` (Road to AlQuds's `places.json` is `content/places_world.json`). Rihla's H5 (the ancestor's era) is answered by the joined story: Zaynab travels
 about 1910 and is Layla's great-great-grandmother.
 
 | # | Item | Status |

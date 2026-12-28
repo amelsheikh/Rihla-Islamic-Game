@@ -7,7 +7,7 @@ The plan is `docs/PLAN.md`. *Last revised 29 November 2026.*
 | Step | What | Status |
 |---|---|---|
 | **J0** | Join the two games in this repository: Road to AlQuds in `road-to-alquds/` with its history; joined instructions, plan, roadmap and tone rules; the last Unity states recorded (459d4b9 and 85c3937) | Done 29 November 2026 (this pull request) |
-| **P0a** | Merge the two content folders into one `content/` (chapters, letters, places, religious texts, interface), with one checker | |
+| **P0a** | Merge the two content folders into one `content/` (chapters, letters, places, religious texts, interface), with one checker | Done 29 November 2026 (`npm run check`: 20 files) |
 | **P0b** | The story bible and the full script, English and Arabic with feminine forms, for chapters 0 to 5 and the ending; every new fact into `NEEDS_REVIEW.md` with a source | |
 | **P0c** | The art bible: mood boards, chapter colours, character sheets (Layla, Nana, Huda, Jiddo, Teta, Zaynab, Khalil, the player), place references | |
 | **P0d** | Find reviewers (scholar, Palestinian historian or educator, Arabic editor) and 10 test families; family play-test of the Unity M1 prologue for words and pacing. ◆ The owner approves the art bible and the script | |

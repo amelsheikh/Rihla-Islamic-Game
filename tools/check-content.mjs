@@ -1,8 +1,9 @@
 // Checks the content files: run with `npm run check`. No dependencies.
 // 1. Every .json file under content/ parses.
-// 2. Every text object (one with an "en" key) also has "ar", both non-empty strings.
+// 2. Every text object (one with an "en" key) also has "ar", both non-empty strings (or lists of paragraphs).
 // 3. "ar_f" never appears without "ar".
-// 4. content/i18n/en.json and ar.json have the same keys.
+// 4. content/i18n/en.json and ar.json have the same keys, except that ar.json may add feminine forms (keys ending
+//    ".f") whose plain key exists.
 // 5. Every religious text has kind, reference, ar, en and a boolean "reviewed".
 // 6. Every item in today.json has id, layer, asOf (YYYY-MM-DD), source, en, ar, reviewed.
 // 7. Every "layer" value is "child" or "adult".
@@ -41,7 +42,9 @@ function visit(node, path, rel) {
   if (node && typeof node === 'object') {
     if ('en' in node && !rel.startsWith('i18n/')) {
       for (const k of ['en', 'ar']) {
-        if (typeof node[k] !== 'string' || node[k].trim() === '') problems.push(`${rel} ${path}: missing or empty "${k}"`);
+        const v = node[k]; // a string, or a list of paragraphs (Rihla's journal)
+        const ok = typeof v === 'string' ? v.trim() !== '' : Array.isArray(v) && v.length > 0 && v.every((p) => typeof p === 'string' && p.trim() !== '');
+        if (!ok) problems.push(`${rel} ${path}: missing or empty "${k}"`);
       }
     }
     if ('ar_f' in node && !('ar' in node)) problems.push(`${rel} ${path}: "ar_f" without "ar"`);
@@ -54,7 +57,11 @@ for (const [rel, d] of Object.entries(data)) visit(d, '', rel);
 const en = data['i18n/en.json'], ar = data['i18n/ar.json'];
 if (en && ar) {
   for (const k of Object.keys(en)) if (!(k in ar)) problems.push(`i18n/ar.json: missing key "${k}"`);
-  for (const k of Object.keys(ar)) if (!(k in en)) problems.push(`i18n/en.json: missing key "${k}"`);
+  for (const k of Object.keys(ar)) {
+    if (k in en) continue;
+    if (k.endsWith('.f') && k.slice(0, -2) in ar) continue; // a feminine form only Arabic needs
+    problems.push(`i18n/en.json: missing key "${k}"`);
+  }
   for (const [k, v] of Object.entries(ar)) if (typeof v !== 'string' || !v.trim()) problems.push(`i18n/ar.json: "${k}" is empty`);
 }
 

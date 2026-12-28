@@ -21,9 +21,9 @@ Rihla (*Roads Without Borders*) and Road to AlQuds (الطريق إلى القد
     religious texts in `content/`.
   - Never invent historical, religious, legal or current facts. Every claim the game teaches goes into
     `NEEDS_REVIEW.md` with its source before it is used. Current events live only in a dated `today.json`.
-- **Content is data**, in English and Arabic, never hard-coded. New Arabic that speaks to the player needs a feminine
-  form too. Until the two content folders are merged (phase P0), Rihla's is `content/` and Road to AlQuds's is
-  `road-to-alquds/content/` (checked with `npm run check` there).
+- **Content is data**, in English and Arabic, never hard-coded, all in the one `content/` folder (see
+  `content/README.md`). New Arabic that speaks to the player needs a feminine form too. Run `npm run check` after any
+  content change. The Unity projects keep frozen copies of their content and are not updated from it.
 - **Well-being rules** (from the plan): no ads, purchases, streaks, timers or notifications; no chat; no personal
   data leaves the device; no flashing light; parent-set play time.
 - Free assets from Poly Haven and ambientCG (CC0); check any other licence first; record every asset in `ASSETS.md`.
