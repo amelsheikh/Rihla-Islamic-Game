@@ -1,4 +1,4 @@
-# Story bible: Rihla, The Road to AlQuds
+# Story guide: Rihla, The Road to AlQuds
 
 Draft 1, 28 December 2026, for the owner's review. It is step P0b-1 of the roadmap. It sets out who the characters are,
 how the story runs and what each chapter does, so the script (P0b-2) can be written line by line from it.
@@ -8,7 +8,7 @@ The approved plan is `docs/PLAN.md`. The tone rules in `docs/TONE.md` and the re
 times (`NEEDS_REVIEW.md` J6). Every fact a chapter teaches has a review number beside it and is not used until it is
 checked. The years given for the family are design choices that fit the real eras, not facts.
 
-## 1. Decisions this bible follows
+## 1. Decisions this guide follows
 
 | Decision | By the owner | Applied here |
 |---|---|---|
@@ -233,7 +233,7 @@ Arabic is written in a simple Modern Standard Arabic a 10-year-old can read, wit
 | Rihla: Jiddo's storybook, chest and Page 1, the AlQuds walk, the drive to Ariha, Ariha, Maqam al-Nabi Musa | Chapter 4's road, Chapter 5's walk, Chapter 1's driving, Zaynab's open roads |
 | Rihla's riddles and Time Lens | The pages from the past |
 
-## 10. New review items this bible adds
+## 10. New review items this guide adds
 
 Added to `NEEDS_REVIEW.md` as J9 to J11: ka'ak (J9), the family's ages against the eras (J10), and the line that
 the player's parents travel with them (J11).

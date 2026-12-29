@@ -20,11 +20,11 @@ the Unreal move (https://claude.ai/artifact/ScvZrsnTTJvs5tCJGr22PF), and Rihla's
 | 28 Dec 2026 | The names: **Layla**; the player's grandmother is **Nana**; Layla's grandmother is **Teta Amina**. |
 | 28 Dec 2026 | **Gaza** appears only in Layla's letters and the adult layer, dated in `today.json`. |
 | 28 Dec 2026 | **Yusuf and Maryam** are Layla's cousins, who join the trip near the end (Chapter 4 onwards). |
-| 29 Dec 2026 | From the story bible: the default girl's name is **Salma**; Ariha's fruit seller is **Umm Yasir**; the family's path from Lifta to the Old City stays. |
+| 29 Dec 2026 | From the story guide: the default girl's name is **Salma**; Ariha's fruit seller is **Umm Yasir**; the family's path from Lifta to the Old City stays. |
 | 28 Dec 2026 | Work that doesn't need Unreal comes first; the Shadow PC is subscribed only when the U0 look test is ready. |
 
 Still open: the final title; the budget for a character artist, voices and music; the default music setting; who
-the reviewers are. The story bible is `docs/STORY_BIBLE.md`.
+the reviewers are. The story guide is `docs/STORY_GUIDE.md`.
 
 ## The story in one paragraph
 
@@ -63,7 +63,7 @@ Each chapter is two halves of about 30 minutes (today, then the past) with a pla
 ## Look, sound and well-being
 
 - **Art:** warm painterly realism. Real light, stone and fabric; slightly stylised characters made by a character
-  artist from an art bible the owner approves. Lumen lighting, one signature light per chapter. The Fajr scene is
+  artist from an art guide the owner approves. Lumen lighting, one signature light per chapter. The Fajr scene is
   built first as the test of the look.
 - **Music:** oud, qanun, nay, daf and voices in gentle maqamat, ideally by a Palestinian composer. A parent picks
   full music, voices and daf only, or nature sounds only. The adhan and recitation are never background music.
@@ -73,7 +73,7 @@ Each chapter is two halves of about 30 minutes (today, then the past) with a pla
 
 ## Phases
 
-Pre-production (art bible, script, reviewers, content merge) → U0 (Unreal on the Shadow PC, Arabic text, the Fajr
+Pre-production (art guide, script, reviewers, content merge) → U0 (Unreal on the Shadow PC, Arabic text, the Fajr
 look test) → vertical slice (Chapter 0 at final quality, play-tested by 10 families) → production (chapters 1 to 5
 and the ending, a historian's check of every page from the past) → polish and release. Then Zaynab's open roads grow
 as a second part. See `docs/ROADMAP.md`.

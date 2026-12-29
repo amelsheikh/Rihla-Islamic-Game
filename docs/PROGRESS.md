@@ -28,11 +28,11 @@
 | The box at the top can be made narrow | Done 20 November 2026 | Prototype `Builds/Rihla-prototype-2026-11-20b.zip` on the Desktop. A small – / + button in its corner (or I) and saved; see below |
 | Picture setting: Fast or Best | Done 20 November 2026 | Prototype `Builds/Rihla-prototype-2026-11-20.zip` on the Desktop. A button at the top (or Q) and Auto on first start. Fast on the laptop: **73.3 FPS** over the 15-minute drive (was 47.5); Best is for a graphics card: see below |
 
-## P0b-1: the story bible (28 December 2026)
+## P0b-1: the story guide (28 December 2026)
 
 - The owner's decisions of 28 December recorded in `docs/PLAN.md`: Layla, Nana and Teta Amina; Gaza only in letters
   and the adult layer; Yusuf and Maryam as Layla's cousins who join near the end. Rihla #4 (P0a) merged.
-- `docs/STORY_BIBLE.md`: the two families and the five generations, every character, the arcs, the recurring
+- `docs/STORY_GUIDE.md`: the two families and the five generations, every character, the arcs, the recurring
   objects, both halves of each chapter, the voices, and what carries over from the Unity builds. New review items
   J9 to J11.
 - No game file changed; `npm run check` passes.
@@ -57,7 +57,7 @@ Next: the script, chapter by chapter (P0b-2), and the reviewer packs and family 
 | `npm run check` | Content OK: 20 files; 4 religious texts awaiting review |
 | Browser prototype: `tsc --noEmit`, `vitest run` | No type errors; 5 of 5 tests pass |
 
-Next: P0b, the story bible and the full script.
+Next: P0b, the story guide and the full script.
 
 ## J0: the two games joined (29 November 2026)
 
