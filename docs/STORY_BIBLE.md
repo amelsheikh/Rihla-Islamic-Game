@@ -18,12 +18,12 @@ checked. The years given for the family are design choices that fit the real era
 | The story tells Palestine and its people, from the land in bloom to today | 29 Nov 2026 | The pages from the past, 1910 to today |
 | Zaynab travels about **1910**, as Layla's great-great-grandmother | 29 Nov 2026 (the joined plan) | This replaces Rihla's earlier Zaynab of the 1300s (`docs/STORY.md`), and answers Rihla's H5 |
 
-Two small changes the decisions bring, for the owner to confirm:
+Two small changes the decisions bring, both approved by the owner on 29 December 2026:
 
 - **The default girl's name.** When a girl player keeps the default name, she is called Amina. With Teta Amina in the
-  story, that makes two Aminas. Proposed: the default becomes **Salma / سلمى**; the boy stays Adam / آدم.
-- **Umm Khalil**, Rihla's fruit seller in Ariha, shares a name with Khalil of Lifta in the family. Proposed: she
-  becomes **Umm Yasir**, so a child doesn't think she is family.
+  story, that makes two Aminas. So the default becomes **Salma / سلمى**; the boy stays Adam / آدم.
+- **Umm Khalil**, Rihla's fruit seller in Ariha, shares a name with Khalil of Lifta in the family. So she
+  becomes **Umm Yasir**, and a child won't think she is family.
 
 ## 2. The story in three sentences
 
@@ -238,9 +238,8 @@ Arabic is written in a simple Modern Standard Arabic a 10-year-old can read, wit
 Added to `NEEDS_REVIEW.md` as J9 to J11: ka'ak (J9), the family's ages against the eras (J10), and the line that
 the player's parents travel with them (J11).
 
-## 11. Questions for the owner
+## 11. Settled with the owner (29 December 2026)
 
-1. The default girl's name: Salma instead of Amina? (section 1)
-2. Rename Ariha's fruit seller to Umm Yasir? (section 1)
-3. Is the family's Lifta-to-Old-City path right for the story you want, or should the family come from another village
-   (or a city such as Yafa)?
+1. The default girl's name is Salma / سلمى (section 1).
+2. Ariha's fruit seller is Umm Yasir (section 1).
+3. The family's path, from Lifta to the Old City, stays as in section 3.

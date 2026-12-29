@@ -21,7 +21,6 @@ The plan is `docs/PLAN.md`. *Last revised 29 November 2026.*
 
 - The Shadow PC (Neo plan), when Claude says U0 is ready to start.
 - The final title; the budget for a character artist, voices and music; the default music setting; the reviewers.
-- From the story bible: the default girl's name (Salma proposed) and renaming Ariha's fruit seller (Umm Yasir).
 - From Rihla: how prayer is shown (with a scholar); which sources to use for the "then" views. Rihla's earlier
   open question on drawing checkpoints and walls is now answered by the joined story, which shows today's struggles
   at a child's level (`docs/TONE.md`).

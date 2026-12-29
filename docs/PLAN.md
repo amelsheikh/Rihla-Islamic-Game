@@ -20,6 +20,7 @@ the Unreal move (https://claude.ai/artifact/ScvZrsnTTJvs5tCJGr22PF), and Rihla's
 | 28 Dec 2026 | The names: **Layla**; the player's grandmother is **Nana**; Layla's grandmother is **Teta Amina**. |
 | 28 Dec 2026 | **Gaza** appears only in Layla's letters and the adult layer, dated in `today.json`. |
 | 28 Dec 2026 | **Yusuf and Maryam** are Layla's cousins, who join the trip near the end (Chapter 4 onwards). |
+| 29 Dec 2026 | From the story bible: the default girl's name is **Salma**; Ariha's fruit seller is **Umm Yasir**; the family's path from Lifta to the Old City stays. |
 | 28 Dec 2026 | Work that doesn't need Unreal comes first; the Shadow PC is subscribed only when the U0 look test is ready. |
 
 Still open: the final title; the budget for a character artist, voices and music; the default music setting; who
