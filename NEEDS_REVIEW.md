@@ -74,3 +74,6 @@ about 1910 and is Layla's great-great-grandmother.
 | J6 | The family (Zaynab, Khalil, Ibrahim, Layla's parents, Layla, Huda) is fiction set in real places and times; it must never be presented as real people. | The owner to approve |
 | J7 | The well-being defaults (how long a session, a time of day): set from published guidance on children's screen use, such as the WHO's and the American Academy of Pediatrics'. | Find and cite the guidance before setting defaults |
 | J8 | Flash safety: follow WCAG 2.3.1 (no more than three flashes in any one second). | Confirm the wording from the W3C's page |
+| J9 | Ka'ak, baked at home with Nana in Chapter 0: which ka'ak (the sesame bread of AlQuds, or the date-filled ka'ak of Eid), and how it is made, so the steps the child does are real. | Choose with the owner; check a recipe source |
+| J10 | The family's years (`docs/STORY_GUIDE.md` section 3): a stonemason in Lifta in the 1930s and 40s, a boy of six leaving in 1948, the Old City from about 1967. Fiction, but each must fit what really happened in those places and years. | A historian to check against H1, H11, H12 |
+| J11 | The trip: the player travels with their parents; the routes, the bridge crossing and visiting Ariha and AlQuds as a visitor from abroad are shown as lawful and as they are done today. | Check with D4 before Chapter 4 is scripted |

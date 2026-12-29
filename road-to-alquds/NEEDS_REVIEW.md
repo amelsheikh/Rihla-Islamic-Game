@@ -65,8 +65,8 @@ Every item that goes into `today.json` is listed here with its source and `asOf`
 
 | # | Item | Status |
 |---|---|---|
-| S1 | The names Layla (the pen-pal) and Nana or Teta (the grandmother). | The owner to choose |
-| S2 | How Gaza is shown (recommended: through letters and the adult layer only). | The owner to choose |
+| S1 | The names Layla (the pen-pal) and Nana or Teta (the grandmother). | Decided 28 Dec 2026: Layla; Nana (the player's grandmother); Teta Amina (Layla's) |
+| S2 | How Gaza is shown (recommended: through letters and the adult layer only). | Decided 28 Dec 2026: letters and the adult layer only |
 | S3 | Layla is a cousin of Rihla's Yusuf and Maryam, granddaughter of Jiddo Ibrahim. | Approved with the plan |
-| S4 | In Arabic the grandmother is called نانا (as in English) until S1 is decided; the default names when the player leaves the name as it is are Adam / آدم and Amina / أمينة. | The owner to choose |
+| S4 | In Arabic the grandmother is called نانا (as in English) until S1 is decided; the default names when the player leaves the name as it is are Adam / آدم and Amina / أمينة. | نانا kept for Nana (28 Dec 2026). The girl's default becomes Salma / سلمى, since Teta Amina is in the story (the owner, 29 Dec 2026) |
 | S5 | Nana's story is fiction: she prayed in al-Aqsa once, long ago, and keeps a photo of the Dome on her shelf (the picture is the evening sky with the Dome drawn by Rihla's builder, not a photograph). | Approved with the plan (M1b brief) |
